@@ -70,3 +70,7 @@ scripts/             utilitários de build
 - O envio ao Google Agenda exige colar um token manualmente, e ele expira em cerca de 1 hora.
 - O backup JSON não inclui os arquivos anexados.
 - Os lembretes usam alarmes inexatos e podem atrasar alguns minutos.
+
+## Licença
+
+Código sob a [Apache License 2.0](LICENSE). As fontes Inter, JetBrains Mono e Plus Jakarta Sans seguem a SIL Open Font License 1.1, com os textos em [licenses/](licenses/).
